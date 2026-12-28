@@ -15,6 +15,7 @@
 
 [English](./README.en.md) · [简体中文](README.md)
 
+原始项目https://github.com/chuspeeism/dashi-ppt-skill
 一个真正适合职场人的 PPT Skill。把文档丢给你的 AI Agent，每一页都自带编辑控制台的 PPT Skill——不满意的地方直接在浏览器里改，改完还能一键导出成真实的、可编辑的 PPTX。
 
 - 12 套视觉主题
