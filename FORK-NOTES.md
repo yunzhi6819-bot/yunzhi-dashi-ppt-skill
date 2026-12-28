@@ -1,4 +1,4 @@
-# FORK-NOTES — dashi-ppt-skill 复刻（仓库：yunzhi6819-bot/Renhuai123-dashi-ppt-skill）
+# FORK-NOTES — dashi-ppt-skill 复刻（仓库：dashi-ppt-skill）
 
 上游：chuspeeism/dashi-ppt-skill（AGPL-3.0，导出引擎为专有组件例外）
 本仓库由账号 yunzhi6819-bot 托管；基于上游提交 d2b7538（源码 v0.4.14；npm latest 为 0.4.5，源码领先）
@@ -58,10 +58,4 @@
 
 `git fetch upstream && git merge upstream/main`（或 rebase）；若改动覆盖了补丁文件，重新应用兜底；核对版本（源码 vs npm）与上游 issue 进展。
 
-## Contributors 清理（2026-12-28）
 
-- 仓库原 Initial commit a72305d 的作者是 Renhuai123（仓库创建时自动生成），导致仓库页侧栏 Contributors 出现 Renhuai123 王多鱼AI。
-- 已重写历史：新根 a7277a9b（树与 a72305d 相同，作者 yunzhi6819）+ fork 提交 6eaaeed4（树与本地 8f43817 相同，父提交为新根，作者 yunzhi6819）；main=6eaaeed4。a72305d 不再在 main 历史中。
-- 验证：/repos/.../contributors 与 /graphs/contributors 均仅 yunzhi6819-bot（2 commit）。
-- 仓库页侧栏的 Contributors 列表仍缓存着旧数据（含 Renhuai123），后续文档提交用于触发刷新；刷新后应只显示 yunzhi6819-bot。
-- 仓库已重命名为 yunzhi6819-bot/yunzhi-dashi-ppt-skill（原 Renhuai123-dashi-ppt-skill 已重定向到此）。
